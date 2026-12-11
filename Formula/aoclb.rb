@@ -5,14 +5,14 @@ class Aoclb < Formula
   homepage "https://github.com/dfribley/advent-of-code-leaderboard"
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/dfribley/advent-of-code-leaderboard/releases/download/v1.2.7/aoclb-osx-x64.tar.gz"
-    sha256 "fadd723ae169f8bd20a7e38bde77957c9ab7d56619cf52844fe7f90400bec78d"
+    url "https://github.com/dfribley/advent-of-code-leaderboard/releases/download/v1.3.0/aoclb-osx-x64.tar.gz"
+    sha256 "f8bdd36ac9d818876def0707d5e33264ebea2c37ca26e04b5822871a42c49646"
   elsif OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/dfribley/advent-of-code-leaderboard/releases/download/v1.2.7/aoclb-osx-arm64.tar.gz"
-    sha256 "5be0edbe96ae61e39a30d040baa62c5cf105ad58f4d77369251c5ed1a892f9cd"
+    url "https://github.com/dfribley/advent-of-code-leaderboard/releases/download/v1.3.0/aoclb-osx-arm64.tar.gz"
+    sha256 "8e565503dbad54f907eb774ac8a0bae3b61a5fbcb443d7fd767b7164bf2c530e"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/dfribley/advent-of-code-leaderboard/releases/download/v1.2.7/aoclb-linux-x64.tar.gz"
-    sha256 "08e0415f54e3516c72d22e837e6a5c4628c718d03990836d002edcf8e83455f5"
+    url "https://github.com/dfribley/advent-of-code-leaderboard/releases/download/v1.3.0/aoclb-linux-x64.tar.gz"
+    sha256 "63935d6096e543d08dca43f105839a9b0fd7ab32dabe23c7f8b5a383aeca10cf"
   else
     odie "Cannot install - Unexpected platform!"
   end
